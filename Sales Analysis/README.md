@@ -216,7 +216,7 @@ The report is a single page, *Sales Analysis*, with the following elements:
 - **Slicers:** Month, Product, Region and Segment.
 
 ### Dashboard
-<img width="735" height="408" alt="image" src="https://github.com/user-attachments/assets/67b7f98a-45a1-4ffa-81da-35270d828d71" />
+<img width="773" height="423" alt="image" src="https://github.com/user-attachments/assets/cb298249-6e23-4767-98de-30089ef595ce" />
 
 ---
 
@@ -226,7 +226,5 @@ The report is a single page, *Sales Analysis*, with the following elements:
 - **Power Query** — data transformation
 - **DAX** — measures: total sales, total costs, profitability, top N, averages
 - **Excel** — source data (`DATA.xlsx`)
-
----
 
 
