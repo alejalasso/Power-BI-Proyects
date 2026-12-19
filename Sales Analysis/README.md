@@ -202,7 +202,7 @@ See section 2 for the full formulas.
 
 ---
 
-## 5. Dashboard Overview
+## 5. Report Overview
 
 The report is a single page, *Sales Analysis*, with the following elements:
 
@@ -215,8 +215,9 @@ The report is a single page, *Sales Analysis*, with the following elements:
 - **Sales, Revenue and Profitability by Segment:** combined line chart with a segment selector.
 - **Slicers:** Month, Product, Region and Segment.
 
-### Dashboard
-<img width="773" height="423" alt="image" src="https://github.com/user-attachments/assets/cb298249-6e23-4767-98de-30089ef595ce" />
+### Report
+<img width="789" height="431" alt="image" src="https://github.com/user-attachments/assets/d2062953-d1fb-4969-9f21-2a25a6bda1a2" />
+
 
 ---
 
