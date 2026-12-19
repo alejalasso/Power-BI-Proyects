@@ -21,7 +21,7 @@ The objective is to transform raw sales records into a single view that connects
 | KPI | Value |
 |---|---|
 | Total Sales | 278K |
-| Average Sales per Customer | $56K |
+| Average Sales per Customer | 56K |
 | Premium Segment Sales | 110K |
 | Top 3 Products Sales | 75K |
 
