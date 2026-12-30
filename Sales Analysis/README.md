@@ -217,7 +217,8 @@ The report is a single page, *Sales Analysis*, with the following elements:
 - **Slicers:** Month, Product, Region and Segment.
 
 ### Report
-<img width="789" height="431" alt="image" src="https://github.com/user-attachments/assets/d2062953-d1fb-4969-9f21-2a25a6bda1a2" />
+<img width="1247" height="712" alt="image" src="https://github.com/user-attachments/assets/84778b65-0dae-42a2-9af6-865418fb94ea" />
+
 
 
 ---
