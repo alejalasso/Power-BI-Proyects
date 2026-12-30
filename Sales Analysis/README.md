@@ -44,8 +44,9 @@ The cost of each sale is the **unit cost of the product × quantity sold**. This
 From it, the model derives:
 
 - **Total Cost** (`Costo_Total`): cost of the products sold.
-- **Total Revenue** (`Ingresos_Totales`): sales minus total cost.
-- **Profitability** (`Rentabilidad`): revenue relative to total cost.
+- **Total Revenue** (`Ventas_Totales`): total sales.
+- **Gross Profit** (`Ingresos_Totales`): sales minus total cost.
+- **Profitability** (`Rentabilidad`): gross profit relative to total sales.
 
 ---
 
@@ -53,7 +54,7 @@ From it, the model derives:
 
 Profitability is a DAX measure, so it recalculates correctly in every filter context (by month, by segment, by region, by product) instead of averaging pre-calculated percentages.
 
-`Rentabilidad = Ingresos_Totales / Costo_Total`
+`Rentabilidad = Ingresos_Totales / Ventas_Totales`
 
 This is why the chart *Sales, Revenue and Profitability by Segment* can show all three metrics on the same time axis: sales and revenue on the primary axis, and profitability as a percentage on the secondary axis.
 
@@ -177,7 +178,7 @@ Ingresos_Totales =
 
 ```DAX
 Rentabilidad =
-DIVIDE ( [Ingresos_Totales], [Costo_Total] )
+DIVIDE ( [Ingresos_Totales], [Ventas_Totales] )
 ```
 
 **Why it scales better:**
